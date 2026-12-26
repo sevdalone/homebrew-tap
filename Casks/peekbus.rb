@@ -1,6 +1,6 @@
 cask "peekbus" do
-  version "0.12.0"
-  sha256 "828c9810697cadab4203448cac9bfd0ab59775077faddd867866e7c53c488727"
+  version "0.12.1"
+  sha256 "619e0027cc8579fc942750bf0ccdd55ba33707b8af8ea053a32c0ad8828dec7f"
 
   url "https://github.com/sevdalone/peekbus/releases/download/v#{version}/Peekbus-osx-arm64.zip"
   name "Peekbus"
